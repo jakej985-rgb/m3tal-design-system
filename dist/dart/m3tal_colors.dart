@@ -91,16 +91,12 @@ class M3talColors {
 /// Tier-3 product accent ramps. Keyed by product id.
 class M3talProductAccent {
   const M3talProductAccent({
-    this.accent,
     required this.deep,
-    this.light,
     required this.primary,
     this.secondary,
     this.tertiary,
   });
-  final Color? accent;
   final Color deep;
-  final Color? light;
   final Color primary;
   final Color? secondary;
   final Color? tertiary;
@@ -129,7 +125,7 @@ abstract final class M3talProductAccents {
   static const Redmusic = M3talProductAccent(
     primary: Color(0xFFE50914),
     deep: Color(0xFFB80710),
-    light: Color(0xFFFF3B30),
+    secondary: Color(0xFFFF3B30),
   );
   static const Cardgames = M3talProductAccent(
     primary: Color(0xFF8B5CF6),
@@ -139,7 +135,7 @@ abstract final class M3talProductAccents {
   static const Idleanimals = M3talProductAccent(
     primary: Color(0xFF0284C7),
     deep: Color(0xFF075985),
-    accent: Color(0xFF38BDF8),
+    secondary: Color(0xFF38BDF8),
   );
 
   static const Map<String, M3talProductAccent> all = {

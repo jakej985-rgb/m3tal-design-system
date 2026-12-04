@@ -124,7 +124,7 @@ export const m3talTokens = {
     "redmusic": {
       "primary": "#E50914",
       "deep": "#B80710",
-      "light": "#FF3B30"
+      "secondary": "#FF3B30"
     },
     "cardgames": {
       "primary": "#8B5CF6",
@@ -134,7 +134,7 @@ export const m3talTokens = {
     "idleanimals": {
       "primary": "#0284C7",
       "deep": "#075985",
-      "accent": "#38BDF8"
+      "secondary": "#38BDF8"
     }
   },
   "typography": {
@@ -287,8 +287,6 @@ export interface M3talProductTheme {
     deep: string;
     secondary?: string;
     tertiary?: string;
-    light?: string;
-    accent?: string;
   };
   /** Optional Tier-3 display font (product-defined). */
   displayFontFamily?: string;

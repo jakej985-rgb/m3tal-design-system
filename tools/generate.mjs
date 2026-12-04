@@ -164,9 +164,7 @@ function accentVars() {
     ];
     for (const [key, value] of Object.entries(p)) {
       if (!['primary', 'deep'].includes(key)) {
-        // 'accent' as an extra key would produce --c-accent-accent; rename it.
-        const suffix = key === 'accent' ? 'highlight' : key;
-        body.push(`  --c-accent-${suffix}: ${value};`);
+        body.push(`  --c-accent-${key}: ${value};`);
       }
     }
     overrides.push(`[data-product='${pid}'] {`);
@@ -783,8 +781,6 @@ export interface M3talProductTheme {
     deep: string;
     secondary?: string;
     tertiary?: string;
-    light?: string;
-    accent?: string;
   };
   /** Optional Tier-3 display font (product-defined). */
   displayFontFamily?: string;

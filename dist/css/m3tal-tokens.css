@@ -122,7 +122,7 @@
   --c-accent: #E50914;
   --c-accent-deep: #B80710;
   --c-accent-soft: color-mix(in srgb, #E50914 14%, transparent);
-  --c-accent-light: #FF3B30;
+  --c-accent-secondary: #FF3B30;
 }
 
 [data-product='cardgames'] {
@@ -136,7 +136,7 @@
   --c-accent: #0284C7;
   --c-accent-deep: #075985;
   --c-accent-soft: color-mix(in srgb, #0284C7 14%, transparent);
-  --c-accent-highlight: #38BDF8;
+  --c-accent-secondary: #38BDF8;
 }
 
 
