@@ -1,0 +1,51 @@
+name: tokens
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tokens/**'
+      - 'tools/**'
+      - 'dist/**'
+      - '.github/workflows/tokens.yml'
+  pull_request:
+    paths:
+      - 'tokens/**'
+      - 'tools/**'
+      - 'dist/**'
+      - '.github/workflows/tokens.yml'
+  workflow_dispatch:
+
+jobs:
+  check-generated:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Verify generated files are up to date
+        run: node tools/generate.mjs --check
+
+      - name: Verify Dart output analyzes cleanly
+        run: |
+          mkdir -p /tmp/m3tal_ui_check/lib
+          cp dist/dart/*.dart /tmp/m3tal_ui_check/lib/
+          cat > /tmp/m3tal_ui_check/pubspec.yaml <<'EOF'
+          name: m3tal_ui_check
+          environment:
+            sdk: ^3.0.0
+          dependencies:
+            flutter:
+              sdk: flutter
+          EOF
+          cd /tmp/m3tal_ui_check
+          flutter pub get
+          flutter analyze

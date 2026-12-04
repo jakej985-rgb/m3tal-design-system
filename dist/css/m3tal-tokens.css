@@ -1,0 +1,222 @@
+/*
+ * m3tal-tokens.css — GENERATED FILE. Do not edit.
+ * Source: tokens/tokens.json · Regenerate: node tools/generate.mjs
+ *
+ * Theme switching: dark is the default (:root / [data-theme='dark']),
+ * [data-theme='light'] flips the core palette, and [data-product='<id>']
+ * overrides the accent ramp (Tier-3 product identity).
+ * Tailwind v4 consumers get utilities via the `@theme inline` block below
+ * (same pattern as m3tal-review-site/src/styles.css).
+ */
+
+:root,
+[data-theme='dark'] {
+  --c-bg: #0B0F14;
+  --c-surface: #111824;
+  --c-surface-raised: #1A2230;
+  --c-surface-overlay: #242B3A;
+  --c-surface-subtle: #0E141D;
+  --c-border-subtle: #253247;
+  --c-border-strong: #37475E;
+  --c-text-primary: #EDF2F7;
+  --c-text-secondary: #A8B3C7;
+  --c-text-muted: #7E8FA8;
+  --c-text-disabled: #5A6B80;
+  --c-accent: #1E88FF;
+  --c-accent-deep: #0B4DFF;
+  --c-on-accent: #FFFFFF;
+  --c-accent-soft: color-mix(in srgb, #1E88FF 14%, transparent);
+  --c-success: #22C55E;
+  --c-success-text: #4ADE80;
+  --c-success-bg: color-mix(in srgb, #22C55E 15%, transparent);
+  --c-warning: #F5A524;
+  --c-warning-text: #FBBF24;
+  --c-warning-bg: color-mix(in srgb, #F5A524 15%, transparent);
+  --c-error: #F43F5E;
+  --c-error-text: #FB7185;
+  --c-error-bg: color-mix(in srgb, #F43F5E 15%, transparent);
+  --c-info: #1E88FF;
+  --c-info-text: #60A5FA;
+  --c-info-bg: color-mix(in srgb, #1E88FF 15%, transparent);
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+  --ff-ui: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ff-body-alt: 'Plus Jakarta Sans', var(--ff-ui);
+  --ff-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --ff-display: var(--ff-ui); /* Tier-3 product override */
+  --touch-target-mobile: 48px;
+  --touch-target-tablet: 56px;
+  --touch-target-spacing: 8px;
+  --transition-max: 200ms;
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --c-scrim: rgb(0 0 0 / 0.6);
+  --bp-compact-max: 599px;
+  --bp-medium-min: 600px;
+  --bp-medium-max: 1024px;
+  --bp-expanded-min: 1025px;
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --c-bg: #FAFAFA;
+  --c-surface: #FFFFFF;
+  --c-surface-raised: #FFFFFF;
+  --c-surface-overlay: #F4F4F5;
+  --c-surface-subtle: #F4F4F5;
+  --c-border-subtle: #E4E4E7;
+  --c-border-strong: #C9C9CF;
+  --c-text-primary: #0E0E10;
+  --c-text-secondary: #5B5B63;
+  --c-text-muted: #6B6B73;
+  --c-text-disabled: #A1A1A8;
+  --c-success: #16A34A;
+  --c-success-text: #15803D;
+  --c-success-bg: color-mix(in srgb, #16A34A 12%, transparent);
+  --c-warning: #D97706;
+  --c-warning-text: #B45309;
+  --c-warning-bg: color-mix(in srgb, #D97706 12%, transparent);
+  --c-error: #DC2626;
+  --c-error-text: #B91C1C;
+  --c-error-bg: color-mix(in srgb, #DC2626 12%, transparent);
+  --c-info: #1E88FF;
+  --c-info-text: #0B4DFF;
+  --c-info-bg: color-mix(in srgb, #1E88FF 12%, transparent);
+  color-scheme: light;
+}
+
+/* Product accent overrides (Tier 3): set data-product on <html> or a subtree. */
+[data-product='monsterlab'] {
+  --c-accent: #6C5CE7;
+  --c-accent-deep: #4834D4;
+  --c-accent-soft: color-mix(in srgb, #6C5CE7 14%, transparent);
+  --c-accent-secondary: #00CEC9;
+}
+
+[data-product='subaru'] {
+  --c-accent: #1E88FF;
+  --c-accent-deep: #0B4DFF;
+  --c-accent-soft: color-mix(in srgb, #1E88FF 14%, transparent);
+}
+
+[data-product='infernal'] {
+  --c-accent: #C92A2A;
+  --c-accent-deep: #8E1B1B;
+  --c-accent-soft: color-mix(in srgb, #C92A2A 14%, transparent);
+  --c-accent-secondary: #8E9AAF;
+  --c-accent-tertiary: #C5A059;
+}
+
+[data-product='redmusic'] {
+  --c-accent: #E50914;
+  --c-accent-deep: #B80710;
+  --c-accent-soft: color-mix(in srgb, #E50914 14%, transparent);
+  --c-accent-light: #FF3B30;
+}
+
+[data-product='cardgames'] {
+  --c-accent: #8B5CF6;
+  --c-accent-deep: #6D28D9;
+  --c-accent-soft: color-mix(in srgb, #8B5CF6 14%, transparent);
+  --c-accent-secondary: #06B6D4;
+}
+
+[data-product='idleanimals'] {
+  --c-accent: #0284C7;
+  --c-accent-deep: #075985;
+  --c-accent-soft: color-mix(in srgb, #0284C7 14%, transparent);
+  --c-accent-highlight: #38BDF8;
+}
+
+
+@theme inline {
+  /* Colors — follow the active theme automatically */
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface-raised: var(--c-surface-raised);
+  --color-surface-overlay: var(--c-surface-overlay);
+  --color-surface-subtle: var(--c-surface-subtle);
+  --color-border-subtle: var(--c-border-subtle);
+  --color-border-strong: var(--c-border-strong);
+  --color-text-primary: var(--c-text-primary);
+  --color-text-secondary: var(--c-text-secondary);
+  --color-text-muted: var(--c-text-muted);
+  --color-text-disabled: var(--c-text-disabled);
+  --color-accent: var(--c-accent);
+  --color-accent-deep: var(--c-accent-deep);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-on-accent: var(--c-on-accent);
+  --color-success: var(--c-success);
+  --color-success-text: var(--c-success-text);
+  --color-success-bg: var(--c-success-bg);
+  --color-warning: var(--c-warning);
+  --color-warning-text: var(--c-warning-text);
+  --color-warning-bg: var(--c-warning-bg);
+  --color-error: var(--c-error);
+  --color-error-text: var(--c-error-text);
+  --color-error-bg: var(--c-error-bg);
+  --color-info: var(--c-info);
+  --color-info-text: var(--c-info-text);
+  --color-info-bg: var(--c-info-bg);
+  --color-scrim: var(--c-scrim);
+
+  /* Fonts (raw --ff-* vars allow product-level display-font override) */
+  --font-sans: var(--ff-ui);
+  --font-mono: var(--ff-mono);
+  --font-display: var(--ff-display);
+
+  /* Radii (static — not theme- or product-dependent) */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  /* Type scale (size + line-height pairs) */
+  --text-display-large: 34px;
+  --text-display-large--line-height: 42px;
+  --text-display-medium: 28px;
+  --text-display-medium--line-height: 36px;
+  --text-headline-large: 24px;
+  --text-headline-large--line-height: 32px;
+  --text-headline-medium: 20px;
+  --text-headline-medium--line-height: 28px;
+  --text-title-large: 18px;
+  --text-title-large--line-height: 24px;
+  --text-body-large: 16px;
+  --text-body-large--line-height: 24px;
+  --text-body-medium: 14px;
+  --text-body-medium--line-height: 20px;
+  --text-label-large: 16px;
+  --text-label-large--line-height: 22px;
+  --text-label-medium: 13px;
+  --text-label-medium--line-height: 18px;
+  --text-label-small: 12px;
+  --text-label-small--line-height: 16px;
+}
+
+/* Raw scale vars available for arbitrary values: var(--space-16),
+   var(--text-body-medium-weight), var(--bp-expanded-min), etc. */
+:root {
+  --text-display-large-weight: 700;
+  --text-display-medium-weight: 700;
+  --text-headline-large-weight: 600;
+  --text-headline-medium-weight: 600;
+  --text-title-large-weight: 500;
+  --text-body-large-weight: 400;
+  --text-body-medium-weight: 400;
+  --text-label-large-weight: 700;
+  --text-label-medium-weight: 600;
+  --text-label-small-weight: 600;
+}
