@@ -9,6 +9,8 @@
   },
   "scripts": {
     "generate": "node tools/generate.mjs",
-    "check": "node tools/generate.mjs --check"
+    "check": "node tools/generate.mjs --check && node tools/contrast-check.mjs",
+    "contrast": "node tools/contrast-check.mjs",
+    "contrast:strict": "node tools/contrast-check.mjs --strict"
   }
 }
