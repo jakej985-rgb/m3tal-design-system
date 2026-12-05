@@ -20,11 +20,11 @@
   --c-border-strong: #37475E;
   --c-text-primary: #EDF2F7;
   --c-text-secondary: #A8B3C7;
-  --c-text-muted: #7E8FA8;
+  --c-text-muted: #8596AE;
   --c-text-disabled: #5A6B80;
   --c-accent: #1E88FF;
   --c-accent-deep: #0B4DFF;
-  --c-on-accent: #FFFFFF;
+  --c-on-accent: #000000;
   --c-accent-soft: color-mix(in srgb, #1E88FF 14%, transparent);
   --c-success: #22C55E;
   --c-success-text: #4ADE80;
@@ -82,10 +82,10 @@
   --c-text-muted: #6B6B73;
   --c-text-disabled: #A1A1A8;
   --c-success: #16A34A;
-  --c-success-text: #15803D;
+  --c-success-text: #166534;
   --c-success-bg: color-mix(in srgb, #16A34A 12%, transparent);
   --c-warning: #D97706;
-  --c-warning-text: #B45309;
+  --c-warning-text: #92400E;
   --c-warning-bg: color-mix(in srgb, #D97706 12%, transparent);
   --c-error: #DC2626;
   --c-error-text: #B91C1C;
@@ -101,6 +101,7 @@
   --c-accent: #6C5CE7;
   --c-accent-deep: #4834D4;
   --c-accent-soft: color-mix(in srgb, #6C5CE7 14%, transparent);
+  --c-on-accent: #FFFFFF;
   --c-accent-secondary: #00CEC9;
 }
 
@@ -108,12 +109,14 @@
   --c-accent: #1E88FF;
   --c-accent-deep: #0B4DFF;
   --c-accent-soft: color-mix(in srgb, #1E88FF 14%, transparent);
+  --c-on-accent: #000000;
 }
 
 [data-product='infernal'] {
   --c-accent: #C92A2A;
   --c-accent-deep: #8E1B1B;
   --c-accent-soft: color-mix(in srgb, #C92A2A 14%, transparent);
+  --c-on-accent: #FFFFFF;
   --c-accent-secondary: #8E9AAF;
   --c-accent-tertiary: #C5A059;
 }
@@ -122,6 +125,7 @@
   --c-accent: #E50914;
   --c-accent-deep: #B80710;
   --c-accent-soft: color-mix(in srgb, #E50914 14%, transparent);
+  --c-on-accent: #FFFFFF;
   --c-accent-secondary: #FF3B30;
 }
 
@@ -129,6 +133,7 @@
   --c-accent: #8B5CF6;
   --c-accent-deep: #6D28D9;
   --c-accent-soft: color-mix(in srgb, #8B5CF6 14%, transparent);
+  --c-on-accent: #000000;
   --c-accent-secondary: #06B6D4;
 }
 
@@ -136,6 +141,7 @@
   --c-accent: #0284C7;
   --c-accent-deep: #075985;
   --c-accent-soft: color-mix(in srgb, #0284C7 14%, transparent);
+  --c-on-accent: #000000;
   --c-accent-secondary: #38BDF8;
 }
 

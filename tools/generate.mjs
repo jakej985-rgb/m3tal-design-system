@@ -145,12 +145,12 @@ function accentVars() {
   const m3talAccent = tokens.color.accent.m3tal;
   defaults.push(`  --c-accent: ${m.primary};`);
   defaults.push(`  --c-accent-deep: ${m.deep};`);
-  defaults.push(`  --c-on-accent: ${m3talAccent.onAccent};`);
+  defaults.push(`  --c-on-accent: ${m.onAccent ?? m3talAccent.onAccent};`);
   if (m3talAccent.soft) {
     defaults.push(`  --c-accent-soft: ${resolveColor(m3talAccent.soft, accentBase).css};`);
   }
   for (const [key, value] of Object.entries(m)) {
-    if (!['primary', 'deep'].includes(key)) {
+    if (!['primary', 'deep', 'onAccent'].includes(key)) {
       defaults.push(`  --c-accent-${key}: ${value};`);
     }
   }
@@ -162,8 +162,11 @@ function accentVars() {
       `  --c-accent-deep: ${p.deep};`,
       `  --c-accent-soft: color-mix(in srgb, ${p.primary} 14%, transparent);`,
     ];
+    if (p.onAccent) {
+      body.push(`  --c-on-accent: ${p.onAccent};`);
+    }
     for (const [key, value] of Object.entries(p)) {
-      if (!['primary', 'deep'].includes(key)) {
+      if (!['primary', 'deep', 'onAccent'].includes(key)) {
         body.push(`  --c-accent-${key}: ${value};`);
       }
     }
@@ -394,7 +397,8 @@ function buildDartColors() {
   lines.push(`  // ---- accent (shared by dark + light) ----`);
   lines.push(`  static const Color accent = ${hexToDartColor(acc.primary)};`);
   lines.push(`  static const Color accentDeep = ${hexToDartColor(acc.deep)};`);
-  lines.push(`  static const Color onAccent = ${hexToDartColor(acc.onAccent)};`);
+  const m3talOnAccent = tokens.productAccents.m3tal.onAccent ?? acc.onAccent;
+  lines.push(`  static const Color onAccent = ${hexToDartColor(m3talOnAccent)};`);
   const softExpr = parseAlphaExpr(acc.soft);
   if (softExpr && softExpr.base === 'accent') {
     lines.push(`  static final Color accentSoft = Color(0xFF${acc.primary.slice(1).toUpperCase()}).withValues(alpha: ${softExpr.pct});`);
@@ -669,7 +673,7 @@ function buildDartTheme() {
   lines.push(`      M3talThemeExtension(`);
   lines.push(`        accent: accent.primary,`);
   lines.push(`        accentDeep: accent.deep,`);
-  lines.push(`        onAccent: M3talColors.onAccent,`);
+  lines.push(`        onAccent: accent.onAccent ?? M3talColors.onAccent,`);
   lines.push(`        accentSecondary: accent.secondary,`);
   lines.push(`        accentTertiary: accent.tertiary,`);
   lines.push(`        displayFontFamily: displayFontFamily,`);
@@ -781,6 +785,8 @@ export interface M3talProductTheme {
     deep: string;
     secondary?: string;
     tertiary?: string;
+    /** Foreground color for text/icons on the accent (black/white per WCAG). */
+    onAccent?: string;
   };
   /** Optional Tier-3 display font (product-defined). */
   displayFontFamily?: string;

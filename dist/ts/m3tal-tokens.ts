@@ -28,7 +28,7 @@ export const m3talTokens = {
       "border-strong": "#37475E",
       "text-primary": "#EDF2F7",
       "text-secondary": "#A8B3C7",
-      "text-muted": "#7E8FA8",
+      "text-muted": "#8596AE",
       "text-disabled": "#5A6B80"
     },
     "light": {
@@ -78,12 +78,12 @@ export const m3talTokens = {
       "light": {
         "success": {
           "fill": "#16A34A",
-          "text": "#15803D",
+          "text": "#166534",
           "bg": "success @ 12%"
         },
         "warning": {
           "fill": "#D97706",
-          "text": "#B45309",
+          "text": "#92400E",
           "bg": "warning @ 12%"
         },
         "error": {
@@ -104,37 +104,44 @@ export const m3talTokens = {
   "productAccents": {
     "m3tal": {
       "primary": "#1E88FF",
-      "deep": "#0B4DFF"
+      "deep": "#0B4DFF",
+      "onAccent": "#000000"
     },
     "monsterlab": {
       "primary": "#6C5CE7",
       "deep": "#4834D4",
-      "secondary": "#00CEC9"
+      "secondary": "#00CEC9",
+      "onAccent": "#FFFFFF"
     },
     "subaru": {
       "primary": "#1E88FF",
-      "deep": "#0B4DFF"
+      "deep": "#0B4DFF",
+      "onAccent": "#000000"
     },
     "infernal": {
       "primary": "#C92A2A",
       "deep": "#8E1B1B",
       "secondary": "#8E9AAF",
-      "tertiary": "#C5A059"
+      "tertiary": "#C5A059",
+      "onAccent": "#FFFFFF"
     },
     "redmusic": {
       "primary": "#E50914",
       "deep": "#B80710",
-      "secondary": "#FF3B30"
+      "secondary": "#FF3B30",
+      "onAccent": "#FFFFFF"
     },
     "cardgames": {
       "primary": "#8B5CF6",
       "deep": "#6D28D9",
-      "secondary": "#06B6D4"
+      "secondary": "#06B6D4",
+      "onAccent": "#000000"
     },
     "idleanimals": {
       "primary": "#0284C7",
       "deep": "#075985",
-      "secondary": "#38BDF8"
+      "secondary": "#38BDF8",
+      "onAccent": "#000000"
     }
   },
   "typography": {
@@ -287,6 +294,8 @@ export interface M3talProductTheme {
     deep: string;
     secondary?: string;
     tertiary?: string;
+    /** Foreground color for text/icons on the accent (black/white per WCAG). */
+    onAccent?: string;
   };
   /** Optional Tier-3 display font (product-defined). */
   displayFontFamily?: string;

@@ -19,7 +19,7 @@ class M3talColors {
   static const Color darkBorderStrong = Color(0xFF37475E);
   static const Color darkTextPrimary = Color(0xFFEDF2F7);
   static const Color darkTextSecondary = Color(0xFFA8B3C7);
-  static const Color darkTextMuted = Color(0xFF7E8FA8);
+  static const Color darkTextMuted = Color(0xFF8596AE);
   static const Color darkTextDisabled = Color(0xFF5A6B80);
 
   // semantic.dark.success
@@ -57,12 +57,12 @@ class M3talColors {
 
   // semantic.light.success
   static const Color lightSuccessFill = Color(0xFF16A34A);
-  static const Color lightSuccessText = Color(0xFF15803D);
+  static const Color lightSuccessText = Color(0xFF166534);
   static final Color lightSuccessBg = Color(0xFF16A34A).withValues(alpha: 0.12);
 
   // semantic.light.warning
   static const Color lightWarningFill = Color(0xFFD97706);
-  static const Color lightWarningText = Color(0xFFB45309);
+  static const Color lightWarningText = Color(0xFF92400E);
   static final Color lightWarningBg = Color(0xFFD97706).withValues(alpha: 0.12);
 
   // semantic.light.error
@@ -78,7 +78,7 @@ class M3talColors {
   // ---- accent (shared by dark + light) ----
   static const Color accent = Color(0xFF1E88FF);
   static const Color accentDeep = Color(0xFF0B4DFF);
-  static const Color onAccent = Color(0xFFFFFFFF);
+  static const Color onAccent = Color(0xFF000000);
   static final Color accentSoft = Color(0xFF1E88FF).withValues(alpha: 0.14);
 
   static const Color scrim = Color(0x99000000);
@@ -92,11 +92,13 @@ class M3talColors {
 class M3talProductAccent {
   const M3talProductAccent({
     required this.deep,
+    this.onAccent,
     required this.primary,
     this.secondary,
     this.tertiary,
   });
   final Color deep;
+  final Color? onAccent;
   final Color primary;
   final Color? secondary;
   final Color? tertiary;
@@ -106,36 +108,43 @@ abstract final class M3talProductAccents {
   static const M3tal = M3talProductAccent(
     primary: Color(0xFF1E88FF),
     deep: Color(0xFF0B4DFF),
+    onAccent: Color(0xFF000000),
   );
   static const Monsterlab = M3talProductAccent(
     primary: Color(0xFF6C5CE7),
     deep: Color(0xFF4834D4),
     secondary: Color(0xFF00CEC9),
+    onAccent: Color(0xFFFFFFFF),
   );
   static const Subaru = M3talProductAccent(
     primary: Color(0xFF1E88FF),
     deep: Color(0xFF0B4DFF),
+    onAccent: Color(0xFF000000),
   );
   static const Infernal = M3talProductAccent(
     primary: Color(0xFFC92A2A),
     deep: Color(0xFF8E1B1B),
     secondary: Color(0xFF8E9AAF),
     tertiary: Color(0xFFC5A059),
+    onAccent: Color(0xFFFFFFFF),
   );
   static const Redmusic = M3talProductAccent(
     primary: Color(0xFFE50914),
     deep: Color(0xFFB80710),
     secondary: Color(0xFFFF3B30),
+    onAccent: Color(0xFFFFFFFF),
   );
   static const Cardgames = M3talProductAccent(
     primary: Color(0xFF8B5CF6),
     deep: Color(0xFF6D28D9),
     secondary: Color(0xFF06B6D4),
+    onAccent: Color(0xFF000000),
   );
   static const Idleanimals = M3talProductAccent(
     primary: Color(0xFF0284C7),
     deep: Color(0xFF075985),
     secondary: Color(0xFF38BDF8),
+    onAccent: Color(0xFF000000),
   );
 
   static const Map<String, M3talProductAccent> all = {

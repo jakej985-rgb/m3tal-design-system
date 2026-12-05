@@ -212,7 +212,7 @@ abstract final class M3talTheme {
       M3talThemeExtension(
         accent: accent.primary,
         accentDeep: accent.deep,
-        onAccent: M3talColors.onAccent,
+        onAccent: accent.onAccent ?? M3talColors.onAccent,
         accentSecondary: accent.secondary,
         accentTertiary: accent.tertiary,
         displayFontFamily: displayFontFamily,
