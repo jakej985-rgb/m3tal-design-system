@@ -20,7 +20,7 @@
   --c-border-strong: #37475E;
   --c-text-primary: #EDF2F7;
   --c-text-secondary: #A8B3C7;
-  --c-text-muted: #7E8FA8;
+  --c-text-muted: #8596AE;
   --c-text-disabled: #5A6B80;
   --c-accent: #1E88FF;
   --c-accent-deep: #0B4DFF;
@@ -82,10 +82,10 @@
   --c-text-muted: #6B6B73;
   --c-text-disabled: #A1A1A8;
   --c-success: #16A34A;
-  --c-success-text: #15803D;
+  --c-success-text: #166534;
   --c-success-bg: color-mix(in srgb, #16A34A 12%, transparent);
   --c-warning: #D97706;
-  --c-warning-text: #B45309;
+  --c-warning-text: #92400E;
   --c-warning-bg: color-mix(in srgb, #D97706 12%, transparent);
   --c-error: #DC2626;
   --c-error-text: #B91C1C;

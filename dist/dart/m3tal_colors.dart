@@ -19,7 +19,7 @@ class M3talColors {
   static const Color darkBorderStrong = Color(0xFF37475E);
   static const Color darkTextPrimary = Color(0xFFEDF2F7);
   static const Color darkTextSecondary = Color(0xFFA8B3C7);
-  static const Color darkTextMuted = Color(0xFF7E8FA8);
+  static const Color darkTextMuted = Color(0xFF8596AE);
   static const Color darkTextDisabled = Color(0xFF5A6B80);
 
   // semantic.dark.success
@@ -57,12 +57,12 @@ class M3talColors {
 
   // semantic.light.success
   static const Color lightSuccessFill = Color(0xFF16A34A);
-  static const Color lightSuccessText = Color(0xFF15803D);
+  static const Color lightSuccessText = Color(0xFF166534);
   static final Color lightSuccessBg = Color(0xFF16A34A).withValues(alpha: 0.12);
 
   // semantic.light.warning
   static const Color lightWarningFill = Color(0xFFD97706);
-  static const Color lightWarningText = Color(0xFFB45309);
+  static const Color lightWarningText = Color(0xFF92400E);
   static final Color lightWarningBg = Color(0xFFD97706).withValues(alpha: 0.12);
 
   // semantic.light.error

@@ -28,7 +28,7 @@ export const m3talTokens = {
       "border-strong": "#37475E",
       "text-primary": "#EDF2F7",
       "text-secondary": "#A8B3C7",
-      "text-muted": "#7E8FA8",
+      "text-muted": "#8596AE",
       "text-disabled": "#5A6B80"
     },
     "light": {
@@ -78,12 +78,12 @@ export const m3talTokens = {
       "light": {
         "success": {
           "fill": "#16A34A",
-          "text": "#15803D",
+          "text": "#166534",
           "bg": "success @ 12%"
         },
         "warning": {
           "fill": "#D97706",
-          "text": "#B45309",
+          "text": "#92400E",
           "bg": "warning @ 12%"
         },
         "error": {
